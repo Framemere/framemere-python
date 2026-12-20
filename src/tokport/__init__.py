@@ -1,4 +1,4 @@
-"""Python client for the TokPort image & video generation API.
+"""Python client for the Framemere image & video generation API.
 
 Docs: https://tokport.io/docs/clients · Models & prices: https://tokport.io/models
 """

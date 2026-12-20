@@ -17,7 +17,7 @@ Model = Union[ModelId, str]
 
 
 class TokPort:
-    """Client for the TokPort image & video generation API (https://tokport.io).
+    """Client for the Framemere image & video generation API (https://tokport.io).
 
     >>> client = TokPort(api_key="sk-...")
     >>> image = client.run("gpt-image-2", {"prompt": "a neon koi", "size": "1024x1024"})

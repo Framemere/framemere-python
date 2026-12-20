@@ -26,7 +26,7 @@ async def _notify(cb: OnQueueUpdate | None, status: QueueStatus) -> None:
 
 
 class AsyncTokPort:
-    """Async client for the TokPort image & video generation API (https://tokport.io).
+    """Async client for the Framemere image & video generation API (https://tokport.io).
 
     >>> async with AsyncTokPort(api_key="sk-...") as client:
     ...     image = await client.run("gpt-image-2", {"prompt": "a neon koi"})

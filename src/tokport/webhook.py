@@ -21,7 +21,7 @@ def verify_webhook(
     tolerance: int = 300,
     now: int | None = None,
 ) -> WebhookPayload | None:
-    """Verify a TokPort webhook and return its payload, or ``None`` if the signature is not valid.
+    """Verify a Framemere webhook and return its payload, or ``None`` if the signature is not valid.
 
     The signature is HMAC-SHA256 over ``f"{timestamp}.{raw_body}"`` with the signing secret of the
     API key (https://tokport.io/dashboard/keys). Pass the body exactly as received, before parsing.

@@ -25,7 +25,7 @@ PENDING = ("IN_QUEUE", "IN_PROGRESS")
 
 
 class TokPortError(Exception):
-    """An error answered by the TokPort API, or raised by the client while waiting on it."""
+    """An error answered by the Framemere API, or raised by the client while waiting on it."""
 
     def __init__(
         self,

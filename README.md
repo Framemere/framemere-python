@@ -1,10 +1,12 @@
-# TokPort Python SDK
+# Framemere Python SDK
+
+The package and import name remain `tokport`. Existing `TokPort` and `AsyncTokPort` clients continue to work.
 
 [![PyPI](https://img.shields.io/pypi/v/tokport.svg)](https://pypi.org/project/tokport/)
 [![Python](https://img.shields.io/pypi/pyversions/tokport.svg)](https://pypi.org/project/tokport/)
-[![CI](https://github.com/TokPort/tokport-python/actions/workflows/ci.yml/badge.svg)](https://github.com/TokPort/tokport-python/actions/workflows/ci.yml)
+[![CI](https://github.com/Framemere/tokport-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Framemere/tokport-python/actions/workflows/ci.yml)
 
-The official Python client for **[TokPort](https://tokport.io/?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**, the pay-as-you-go API for image and video generation. One API key gives you GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image, Wan and [30+ more models](https://tokport.io/models?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
+The official Python client for **[Framemere](https://tokport.io/?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
 
 - Sync calls: images come back inline. For videos the client submits the task, polls it and downloads the clip
 - A queue with live status (server-sent events, with polling as a fallback), webhooks and cancellation
@@ -14,7 +16,7 @@ The official Python client for **[TokPort](https://tokport.io/?utm_source=pypi&u
 pip install tokport
 ```
 
-Get an API key at **[tokport.io/dashboard/keys](https://tokport.io/dashboard/keys?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**. New accounts can [sign up here](https://tokport.io/register?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
+Get an API key at **[API keys](https://tokport.io/dashboard/keys?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**. New accounts can [sign up here](https://tokport.io/register?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
 
 ## Quickstart
 
@@ -22,7 +24,7 @@ Get an API key at **[tokport.io/dashboard/keys](https://tokport.io/dashboard/key
 import os
 from tokport import TokPort
 
-client = TokPort(api_key=os.environ["TOKPORT_API_KEY"])
+client = TokPort(api_key=os.environ["FRAMEMERE_API_KEY"])
 
 # Image: answers inline
 image = client.run("gpt-image-2", {"prompt": "a neon koi in a rainy alley", "size": "1024x1024"})
@@ -82,7 +84,7 @@ clip = client.run("kling-3-0", {"prompt": "she turns and smiles", "image": photo
 ```python
 from tokport import verify_webhook
 
-payload = verify_webhook(raw_body, request.headers, os.environ["TOKPORT_WEBHOOK_SECRET"])
+payload = verify_webhook(raw_body, request.headers, os.environ["FRAMEMERE_WEBHOOK_SECRET"])
 if payload is None:
     return Response(status=400)
 ```
@@ -104,7 +106,7 @@ for m in client.models.list(modality="video"):
 | [Qwen Image 3.0](https://tokport.io/models/qwen-image-v3?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [Wan 3.0 Video](https://tokport.io/models/wan3-video?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
 | [Grok Image 2.0](https://tokport.io/models/grok-image-2-0?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [HappyHorse 1.1](https://tokport.io/models/happyhorse-1-1?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
 
-Live per-model rates: [tokport.io/pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
+Live per-model rates: [Pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
 
 ## Errors
 
@@ -112,7 +114,7 @@ API errors raise `tokport.TokPortError` with `.status`, `.code`, `.message` and 
 
 ## Already using the OpenAI SDK?
 
-TokPort is OpenAI-compatible, so you can also just point the OpenAI SDK at it:
+Framemere is OpenAI-compatible, so you can also just point the OpenAI SDK at it:
 
 ```python
 from openai import OpenAI
@@ -123,10 +125,10 @@ client.images.generate(model="seedream-5-pro", prompt="a lighthouse at dusk")
 
 ## Links
 
-- Docs: [tokport.io/docs](https://tokport.io/docs?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- Models: [tokport.io/models](https://tokport.io/models?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- Pricing: [tokport.io/pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- Other SDKs: [TypeScript](https://github.com/TokPort/tokport-js) · [Go](https://github.com/TokPort/tokport-go)
+- [Documentation](https://tokport.io/docs?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
+- [Model catalog](https://tokport.io/models?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
+- [Pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
+- Other SDKs: [TypeScript](https://github.com/Framemere/tokport-js) · [Go](https://github.com/Framemere/tokport-go)
 
 ## License
 

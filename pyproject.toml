@@ -5,11 +5,11 @@ build-backend = "hatchling.build"
 [project]
 name = "tokport"
 dynamic = ["version"]
-description = "Python SDK for the TokPort image & video generation API (GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image) — https://tokport.io"
+description = "Python SDK for the Framemere image & video generation API (GPT Image, Nano Banana, Seedream, Seedance, Kling, Qwen Image)"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "TokPort", email = "support@tokport.io" }]
+authors = [{ name = "Framemere", email = "support@tokport.io" }]
 requires-python = ">=3.9"
 dependencies = [
   "httpx>=0.25,<1",
@@ -49,8 +49,8 @@ Documentation = "https://tokport.io/docs/clients?utm_source=pypi&utm_medium=pack
 Models = "https://tokport.io/models?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
 Pricing = "https://tokport.io/pricing?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
 "Get an API key" = "https://tokport.io/register?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-Source = "https://github.com/TokPort/tokport-python"
-Changelog = "https://github.com/TokPort/tokport-python/releases"
+Source = "https://github.com/Framemere/tokport-python"
+Changelog = "https://github.com/Framemere/tokport-python/releases"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-asyncio>=0.23", "mypy>=1.10", "ruff>=0.5"]
