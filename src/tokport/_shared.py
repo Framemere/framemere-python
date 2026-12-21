@@ -13,8 +13,8 @@ from ._models import MODEL_MODALITY
 from ._version import __version__
 from .types import Input, TaskKind
 
-DEFAULT_BASE_URL = "https://api.tokport.io"
-DEFAULT_SITE_URL = "https://tokport.io"
+DEFAULT_BASE_URL = "https://api.framemere.com"
+DEFAULT_SITE_URL = "https://framemere.com"
 DEFAULT_TIMEOUT_S = 600.0
 
 USER_AGENT = f"tokport-python/{__version__}"

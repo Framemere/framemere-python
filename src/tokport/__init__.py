@@ -1,6 +1,6 @@
 """Python client for the TokPort image & video generation API.
 
-Docs: https://tokport.io/docs/clients · Models & prices: https://tokport.io/models
+Docs: https://framemere.com/docs/clients · Models & prices: https://framemere.com/models
 """
 
 from ._async_client import AsyncModels, AsyncQueue, AsyncTokPort

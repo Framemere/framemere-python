@@ -1,4 +1,4 @@
-"""Response shapes returned by the TokPort API (https://tokport.io/docs)."""
+"""Response shapes returned by the TokPort API (https://framemere.com/docs)."""
 
 from __future__ import annotations
 

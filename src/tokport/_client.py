@@ -17,7 +17,7 @@ Model = Union[ModelId, str]
 
 
 class TokPort:
-    """Client for the TokPort image & video generation API (https://tokport.io).
+    """Client for the TokPort image & video generation API (https://framemere.com).
 
     >>> client = TokPort(api_key="sk-...")
     >>> image = client.run("gpt-image-2", {"prompt": "a neon koi", "size": "1024x1024"})
@@ -35,7 +35,7 @@ class TokPort:
         http_client: httpx.Client | None = None,
     ) -> None:
         if not api_key:
-            raise TokPortError("Provide api_key (get one at https://tokport.io/dashboard/keys)", 0, "config")
+            raise TokPortError("Provide api_key (get one at https://framemere.com/dashboard/keys)", 0, "config")
         self.api_key = api_key
         self.base_url = base_url.rstrip("/")
         self.queue_url = (queue_url or base_url).rstrip("/")
