@@ -26,7 +26,7 @@ async def _notify(cb: OnQueueUpdate | None, status: QueueStatus) -> None:
 
 
 class AsyncTokPort:
-    """Async client for the Framemere image & video generation API (https://tokport.io).
+    """Async client for the Framemere image & video generation API (https://framemere.com).
 
     >>> async with AsyncTokPort(api_key="sk-...") as client:
     ...     image = await client.run("gpt-image-2", {"prompt": "a neon koi"})
@@ -43,7 +43,7 @@ class AsyncTokPort:
         http_client: httpx.AsyncClient | None = None,
     ) -> None:
         if not api_key:
-            raise TokPortError("Provide api_key (get one at https://tokport.io/dashboard/keys)", 0, "config")
+            raise TokPortError("Provide api_key (get one at https://framemere.com/dashboard/keys)", 0, "config")
         self.api_key = api_key
         self.base_url = base_url.rstrip("/")
         self.queue_url = (queue_url or base_url).rstrip("/")

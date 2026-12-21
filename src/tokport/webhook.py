@@ -24,7 +24,7 @@ def verify_webhook(
     """Verify a Framemere webhook and return its payload, or ``None`` if the signature is not valid.
 
     The signature is HMAC-SHA256 over ``f"{timestamp}.{raw_body}"`` with the signing secret of the
-    API key (https://tokport.io/dashboard/keys). Pass the body exactly as received, before parsing.
+    API key (https://framemere.com/dashboard/keys). Pass the body exactly as received, before parsing.
     """
     lower = {k.lower(): v for k, v in headers.items()}
     timestamp = lower.get("x-tokport-webhook-timestamp", "")

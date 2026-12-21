@@ -1,22 +1,22 @@
 # Framemere Python SDK
 
-The package and import name remain `tokport`. Existing `TokPort` and `AsyncTokPort` clients continue to work.
-
 [![PyPI](https://img.shields.io/pypi/v/tokport.svg)](https://pypi.org/project/tokport/)
 [![Python](https://img.shields.io/pypi/pyversions/tokport.svg)](https://pypi.org/project/tokport/)
-[![CI](https://github.com/Framemere/tokport-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Framemere/tokport-python/actions/workflows/ci.yml)
+[![CI](https://github.com/Framemere/framemere-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Framemere/framemere-python/actions/workflows/ci.yml)
 
-The official Python client for **[Framemere](https://tokport.io/?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
+The official Python client for **[Framemere](https://framemere.com/?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
 
 - Sync calls: images come back inline. For videos the client submits the task, polls it and downloads the clip
 - A queue with live status (server-sent events, with polling as a fallback), webhooks and cancellation
 - Sync `TokPort` and async `AsyncTokPort` clients, fully typed, one dependency (`httpx`)
 
+The Python package name `tokport` and the `TokPort` and `AsyncTokPort` imports are unchanged.
+
 ```bash
 pip install tokport
 ```
 
-Get an API key at **[API keys](https://tokport.io/dashboard/keys?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)**. New accounts can [sign up here](https://tokport.io/register?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
+Get an API key at **[API keys](https://framemere.com/dashboard/keys?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)**. New accounts can [sign up here](https://framemere.com/register?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python).
 
 ## Quickstart
 
@@ -91,7 +91,7 @@ if payload is None:
 
 ## Models
 
-`tokport.ModelId` lists the model ids that were live when this release was built, so editors can autocomplete them. Any newer id from the [model catalog](https://tokport.io/models?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) works too. You can also query the catalog at runtime:
+`tokport.ModelId` lists the model ids that were live when this release was built, so editors can autocomplete them. Any newer id from the [model catalog](https://framemere.com/models?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) works too. You can also query the catalog at runtime:
 
 ```python
 for m in client.models.list(modality="video"):
@@ -100,13 +100,13 @@ for m in client.models.list(modality="video"):
 
 | Image | Video |
 | --- | --- |
-| [GPT Image 2](https://tokport.io/models/gpt-image-2?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [Seedance 2.5](https://tokport.io/models/seedance-2-5?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
-| [Nano Banana 3 Pro](https://tokport.io/models/nano-banana-3-pro?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [Seedance 2.0 Fast](https://tokport.io/models/seedance-2-0-fast?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
-| [Seedream 5 Pro](https://tokport.io/models/seedream-5-pro?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [Kling 3.0](https://tokport.io/models/kling-3-0?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
-| [Qwen Image 3.0](https://tokport.io/models/qwen-image-v3?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [Wan 3.0 Video](https://tokport.io/models/wan3-video?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
-| [Grok Image 2.0](https://tokport.io/models/grok-image-2-0?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) | [HappyHorse 1.1](https://tokport.io/models/happyhorse-1-1?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python) |
+| [GPT Image 2](https://framemere.com/models/gpt-image-2?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) | [Seedance 2.5](https://framemere.com/models/seedance-2-5?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) |
+| [Nano Banana 3 Pro](https://framemere.com/models/nano-banana-3-pro?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) | [Seedance 2.0 Fast](https://framemere.com/models/seedance-2-0-fast?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) |
+| [Seedream 5 Pro](https://framemere.com/models/seedream-5-pro?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) | [Kling 3.0](https://framemere.com/models/kling-3-0?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) |
+| [Qwen Image 3.0](https://framemere.com/models/qwen-image-v3?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) | [Wan 3.0 Video](https://framemere.com/models/wan3-video?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) |
+| [Grok Image 2.0](https://framemere.com/models/grok-image-2-0?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) | [HappyHorse 1.1](https://framemere.com/models/happyhorse-1-1?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python) |
 
-Live per-model rates: [Pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python).
+Live per-model rates: [Pricing](https://framemere.com/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python).
 
 ## Errors
 
@@ -119,16 +119,16 @@ Framemere is OpenAI-compatible, so you can also just point the OpenAI SDK at it:
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="https://api.tokport.io/v1", api_key="sk-...")
+client = OpenAI(base_url="https://api.framemere.com/v1", api_key="sk-...")
 client.images.generate(model="seedream-5-pro", prompt="a lighthouse at dusk")
 ```
 
 ## Links
 
-- [Documentation](https://tokport.io/docs?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- [Model catalog](https://tokport.io/models?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- [Pricing](https://tokport.io/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=tokport-python)
-- Other SDKs: [TypeScript](https://github.com/Framemere/tokport-js) · [Go](https://github.com/Framemere/tokport-go)
+- [Documentation](https://framemere.com/docs?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)
+- [Model catalog](https://framemere.com/models?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)
+- [Pricing](https://framemere.com/pricing?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)
+- Other SDKs: [TypeScript](https://github.com/Framemere/framemere-js) · [Go](https://github.com/Framemere/framemere-go)
 
 ## License
 

@@ -9,14 +9,14 @@ description = "Python SDK for the Framemere image & video generation API (GPT Im
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Framemere", email = "support@tokport.io" }]
+authors = [{ name = "Framemere", email = "support@framemere.com" }]
 requires-python = ">=3.9"
 dependencies = [
   "httpx>=0.25,<1",
   "typing-extensions>=4.7; python_version < '3.11'",
 ]
 keywords = [
-  "tokport",
+  "framemere",
   "image generation",
   "video generation",
   "text-to-image",
@@ -44,13 +44,13 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://tokport.io/?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-Documentation = "https://tokport.io/docs/clients?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-Models = "https://tokport.io/models?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-Pricing = "https://tokport.io/pricing?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-"Get an API key" = "https://tokport.io/register?utm_source=pypi&utm_medium=package&utm_campaign=tokport-python"
-Source = "https://github.com/Framemere/tokport-python"
-Changelog = "https://github.com/Framemere/tokport-python/releases"
+Homepage = "https://framemere.com/?utm_source=pypi&utm_medium=package&utm_campaign=framemere-python"
+Documentation = "https://framemere.com/docs/clients?utm_source=pypi&utm_medium=package&utm_campaign=framemere-python"
+Models = "https://framemere.com/models?utm_source=pypi&utm_medium=package&utm_campaign=framemere-python"
+Pricing = "https://framemere.com/pricing?utm_source=pypi&utm_medium=package&utm_campaign=framemere-python"
+"Get an API key" = "https://framemere.com/register?utm_source=pypi&utm_medium=package&utm_campaign=framemere-python"
+Source = "https://github.com/Framemere/framemere-python"
+Changelog = "https://github.com/Framemere/framemere-python/releases"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-asyncio>=0.23", "mypy>=1.10", "ruff>=0.5"]
