@@ -1,7 +1,5 @@
 # Framemere Python SDK
 
-[![PyPI](https://img.shields.io/pypi/v/tokport.svg)](https://pypi.org/project/tokport/)
-[![Python](https://img.shields.io/pypi/pyversions/tokport.svg)](https://pypi.org/project/tokport/)
 [![CI](https://github.com/Framemere/framemere-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Framemere/framemere-python/actions/workflows/ci.yml)
 
 The official Python client for **[Framemere](https://framemere.com/?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)**, the pay-as-you-go API for image and video generation. Check `GET /v1/models` for the exact IDs available to your key before submitting a generation.
@@ -12,8 +10,12 @@ The official Python client for **[Framemere](https://framemere.com/?utm_source=p
 
 The Python package name `tokport` and the `TokPort` and `AsyncTokPort` imports are unchanged.
 
+The package is not on PyPI yet, so install it from GitHub. You need Git and Python 3.9 or newer. In your project folder (an empty one works):
+
 ```bash
-pip install tokport
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m pip install "tokport @ git+https://github.com/Framemere/framemere-python.git"
 ```
 
 Get an API key at **[API keys](https://framemere.com/dashboard/keys?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python)**. New accounts can [sign up here](https://framemere.com/register?utm_source=pypi&utm_medium=readme&utm_campaign=framemere-python).
